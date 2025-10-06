@@ -8,6 +8,7 @@ import seaborn as sns
 from mpl_toolkits.axes_grid1.inset_locator import inset_axes
 import matplotlib.image as mpimg
 
+# %%
 # Define the basic parameters of the network
 K=1633
 N_I = 6300
